@@ -1,0 +1,42 @@
+2025-12-28 14:28:26 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium Project\Opencarv121\master.xml
+
+2025-12-28 14:29:41 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium Project\Opencarv121\master.xml
+
+2025-12-28 14:30:41 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium Project\Opencarv121\master.xml
+
+2025-12-28 14:32:16 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium Project\Opencarv121\master.xml
+
+2025-12-28 14:34:24 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium Project\Opencarv121\master.xml
+
+2025-12-28 14:34:35 INFO  TC001_AccountRegistraionTest:14 - Starting TC001_AccountRegistraionTest
+2025-12-28 14:34:35 INFO  TC001_AccountRegistraionTest:20 - Click on My Acoount link
+2025-12-28 14:34:36 INFO  TC001_AccountRegistraionTest:22 - Click on Register link
+2025-12-28 14:34:36 INFO  TC001_AccountRegistraionTest:25 - Providing custormer details
+2025-12-28 14:34:37 INFO  TC001_AccountRegistraionTest:37 - Validating expected message
+2025-12-28 14:34:55 INFO  TC001_AccountRegistraionTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2025-12-28 14:35:08 INFO  Utils:112 - [TestNG] Running:
+  C:\Selenium Project\Opencarv121\master.xml
+
+2025-12-28 14:35:12 INFO  TC001_AccountRegistraionTest:14 - Starting TC001_AccountRegistraionTest
+2025-12-28 14:35:12 INFO  TC001_AccountRegistraionTest:20 - Click on My Acoount link
+2025-12-28 14:35:13 INFO  TC001_AccountRegistraionTest:22 - Click on Register link
+2025-12-28 14:35:13 INFO  TC001_AccountRegistraionTest:25 - Providing custormer details
+2025-12-28 14:35:15 INFO  TC001_AccountRegistraionTest:37 - Validating expected message
+2025-12-28 14:35:15 INFO  TC001_AccountRegistraionTest:41 - Test passed
+2025-12-28 14:35:15 INFO  TC001_AccountRegistraionTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2025-12-28 14:35:18 INFO  TC002_loginTest:15 - ********* Staring TC002_loginTest **************
+2025-12-28 14:35:20 INFO  TC002_loginTest:35 - ********* Finished TC002_loginTest **************
+2025-12-28 14:35:45 INFO  TC001_AccountRegistraionTest:14 - Starting TC001_AccountRegistraionTest
+2025-12-28 14:35:45 INFO  TC001_AccountRegistraionTest:20 - Click on My Acoount link
+2025-12-28 14:35:45 INFO  TC001_AccountRegistraionTest:22 - Click on Register link
+2025-12-28 14:35:45 INFO  TC001_AccountRegistraionTest:25 - Providing custormer details
+2025-12-28 14:35:47 INFO  TC001_AccountRegistraionTest:37 - Validating expected message
+2025-12-28 14:35:47 INFO  TC001_AccountRegistraionTest:41 - Test passed
+2025-12-28 14:35:47 INFO  TC001_AccountRegistraionTest:51 - ***** Finished TC001_AccountRegistrationTest *****
+2025-12-28 14:35:50 INFO  TC002_loginTest:15 - ********* Staring TC002_loginTest **************
+2025-12-28 14:35:52 INFO  TC002_loginTest:35 - ********* Finished TC002_loginTest **************
